@@ -1,0 +1,11 @@
+Optional Custom Font Folder
+===========================
+Hit's Register is already configured to use the font family:
+  font-family: 'Black Kiyrand', 'Cinzel Decorative', 'Playfair Display', Georgia, serif;
+
+If you have the local "Black Kiyrand" font file on your computer:
+1. Rename it to BlackKiyrand.ttf (or BlackKiyrand.woff2)
+2. Place it inside this "fonts/" folder before uploading to Netlify / GitHub Pages.
+
+If you do not add a local file, the app automatically falls back to a bold decorative
+display serif font so "Developed by: Hit Govani" always looks crisp and styled.
